@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="760" viewBox="0 0 1600 760" role="img" aria-labelledby="title desc">
+<title id="title">PK Magnum — vidrios blindados para vehículos</title>
+<desc id="desc">Banner premium con una SUV oscura protegida por un escudo de vidrio.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071522"/><stop offset=".58" stop-color="#10293a"/><stop offset="1" stop-color="#06111d"/></linearGradient>
+  <linearGradient id="glass" x2=".9" y2="1"><stop stop-color="#b8eaff" stop-opacity=".78"/><stop offset=".42" stop-color="#3ea9d4" stop-opacity=".36"/><stop offset="1" stop-color="#0b3148" stop-opacity=".78"/></linearGradient>
+  <linearGradient id="body" x2="0" y2="1"><stop stop-color="#324757"/><stop offset=".45" stop-color="#172b38"/><stop offset="1" stop-color="#08131d"/></linearGradient>
+  <linearGradient id="gold" x2="1"><stop stop-color="#c59650"/><stop offset=".52" stop-color="#f0cf87"/><stop offset="1" stop-color="#b47a37"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#3c9dca" stop-opacity=".34"/><stop offset="1" stop-color="#3c9dca" stop-opacity="0"/></radialGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="30"/></filter>
+  <filter id="shadow" x="-30%" y="-40%" width="160%" height="190%"><feDropShadow dx="0" dy="24" stdDeviation="22" flood-color="#000" flood-opacity=".48"/></filter>
+</defs>
+<rect width="1600" height="760" fill="url(#bg)"/>
+<circle cx="1190" cy="360" r="370" fill="url(#glow)" filter="url(#blur)"/>
+<path d="M0 590 Q360 520 740 600 T1600 550 V760 H0Z" fill="#091721" opacity=".84"/>
+<path d="M0 658 Q470 600 900 660 T1600 622" fill="none" stroke="#39718a" stroke-opacity=".19" stroke-width="2"/>
+<g opacity=".25" stroke="#8fd8f5" stroke-width="2"><path d="M1100 120v56M1072 148h56"/><path d="M1450 470v36M1432 488h36"/><path d="M950 245v26M937 258h26"/></g>
+<!-- Shield / ballistic-glass cue -->
+<path d="M1265 108 1450 174v137c0 132-78 227-185 280-107-53-185-148-185-280V174Z" fill="#0e2a3a" fill-opacity=".22" stroke="#8dd8f4" stroke-opacity=".58" stroke-width="3"/>
+<path d="M1265 133 1427 191v119c0 112-64 194-162 245-98-51-162-133-162-245V191Z" fill="url(#glass)" fill-opacity=".16" stroke="#b8ecff" stroke-opacity=".4" stroke-width="2"/>
+<path d="m1184 320 50 50 111-121" fill="none" stroke="#d8f4ff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+<!-- SUV -->
+<g filter="url(#shadow)">
+  <path d="M674 484 711 416Q725 389 763 377l115-40q39-15 85-14l187 6q43 2 75 28l94 78 91 29q28 9 36 37l13 42q5 19-16 27l-61 21H665l-47-31q-14-10-8-27l17-39q10-24 47-32Z" fill="url(#body)" stroke="#738d9d" stroke-opacity=".45" stroke-width="3"/>
+  <path d="m757 394 120-39q37-12 81-11l-8 105H701l29-39q8-11 27-16Z" fill="url(#glass)" stroke="#9fd9ed" stroke-opacity=".52" stroke-width="3"/>
+  <path d="m976 345 174 5q34 1 61 23l72 68H968Z" fill="url(#glass)" stroke="#9fd9ed" stroke-opacity=".52" stroke-width="3"/>
+  <path d="m970 348-4 94M1170 353l-9 88" stroke="#203744" stroke-width="9"/>
+  <path d="M676 485h580q35 0 55 19l28 26H656Z" fill="#142632" opacity=".9"/>
+  <path d="M643 502q52 8 94 1M1260 468l80 20" fill="none" stroke="#d3e6ed" stroke-opacity=".55" stroke-width="5"/>
+  <path d="m634 532 55 5-14 24h-53Z" fill="#f1bd73"/><path d="m1351 510 39 8 10 20-45-5Z" fill="#e16f59"/>
+  <path d="M812 448v95M970 444v99M1172 445v95" stroke="#0b1720" stroke-width="7"/>
+  <path d="M700 550h545" stroke="#b2c6ce" stroke-opacity=".22" stroke-width="2"/>
+  <circle cx="792" cy="568" r="58" fill="#070d12" stroke="#536c7a" stroke-width="8"/><circle cx="792" cy="568" r="31" fill="#1c3442" stroke="#9bb3bd" stroke-width="4"/><circle cx="792" cy="568" r="9" fill="#9cb0b9"/>
+  <circle cx="1210" cy="568" r="58" fill="#070d12" stroke="#536c7a" stroke-width="8"/><circle cx="1210" cy="568" r="31" fill="#1c3442" stroke="#9bb3bd" stroke-width="4"/><circle cx="1210" cy="568" r="9" fill="#9cb0b9"/>
+</g>
+<!-- Brand and headline -->
+<text x="102" y="124" fill="url(#gold)" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" letter-spacing="7">PK MAGNUM</text>
+<path d="M102 151h84" stroke="url(#gold)" stroke-width="3"/>
+<text x="98" y="265" fill="#f3f7fa" font-family="Arial, Helvetica, sans-serif" font-size="57" font-weight="700" letter-spacing="1">Protección que</text>
+<text x="98" y="330" fill="#f3f7fa" font-family="Arial, Helvetica, sans-serif" font-size="57" font-weight="700" letter-spacing="1">se siente.</text>
+<text x="102" y="383" fill="#a9c1cd" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="2">VIDRIOS BLINDADOS PARA VEHÍCULOS</text>
+<rect x="102" y="432" width="284" height="54" rx="27" fill="url(#gold)"/>
+<text x="244" y="467" text-anchor="middle" fill="#13212a" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="2">SEGURIDAD PREMIUM</text>
+<text x="102" y="684" fill="#6f8997" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="2">CONFIANZA EN CADA TRAYECTO</text>
+</svg>
